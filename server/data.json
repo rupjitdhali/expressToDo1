@@ -1,0 +1,60 @@
+[
+  {
+    "fullName": "user1",
+    "age": 21,
+    "isAlive": true
+  },
+  {
+    "fullName": "user2",
+    "age": 22,
+    "isAlive": true
+  },
+  {
+    "fullName": "user3",
+    "age": 23,
+    "isAlive": false
+  },
+  {
+    "fullName": "user2",
+    "age": 22,
+    "isAlive": true
+  },
+  {
+    "fullName": "user3",
+    "age": 23,
+    "isAlive": false
+  },
+  {
+    "fullName": "user3",
+    "age": 23,
+    "isAlive": false
+  },
+  {
+    "fullName": "rupjit",
+    "age": 19,
+    "isAlive": true
+  },
+  {
+    "fullName": "Ibrahim",
+    "age": 20,
+    "isAlive": true
+  },
+  {
+    "id": "e6e38377-efff-470f-876f-36c0eca62f9c",
+    "fullName": "Rupjit",
+    "age": 19,
+    "isAlive": true
+  },
+  {
+    "id": "fe5bb2ed-325e-4209-abea-06be7ed76e25",
+    "fullName": "Malik",
+    "age": 21,
+    "isAlive": true
+  },
+  {
+    "id": "a716335e-1b72-4c94-91e0-c8a4b1d093f2",
+    "fullName": "Malik",
+    "age": 21,
+    "isAlive": true
+  }
+]
